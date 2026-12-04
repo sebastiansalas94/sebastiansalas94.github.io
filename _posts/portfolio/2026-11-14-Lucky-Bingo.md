@@ -9,12 +9,12 @@ share-img: /assets/img/LuckyBingo/LuckyBingo_2.png
 gh-repo: daattali/beautiful-jekyll
 ---
 
+Lucky Bingo is a short psychological-horror point-and-click game made for the [2026 Unity Game Jam](https://itch.io/jam/official-unity-game-jam-2026), with the theme "Lucky Number".
+
 <div class="project-link-buttons">
   <a class="project-link-button itch" href="https://sebastiansalas94.itch.io/lucky-bingo" target="_blank" rel="noopener noreferrer">Itch.io</a>
   <a class="project-link-button github" href="https://github.com/sebastiansalas94/LuckyBingo" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
 </div>
-
-Lucky Bingo is a short psychological-horror point-and-click game made for the [2026 Unity Game Jam](https://itch.io/jam/official-unity-game-jam-2026), with the theme "Lucky Number".
 
 *Spin the numbers Stephen. Unimaginable riches await you.*
 
@@ -58,14 +58,14 @@ The Game Jam was in seven days + a buffer of 2 days. We first started doing the 
 
 08/11/2026
 
-This is the prototype with the first sequence with the roll animation. 
+This is the prototype with the first sequence with a simple roll animation. Was the first version of the prototype to share the vision we had as a team.
 <video autoplay loop muted playsinline style="width: 600px;">
   <source src="/assets/video/LuckyBingo/LuckyBingo_Sequence.mp4">
 </video>
 
 09/11/2026
 
-This is the prototype with the whole sequence. 
+This is the prototype with the whole sequence. Using the UI to indicate in which turn the player were in. Initially we thought about hiding and interacting with the lotto ticket using the [M] key but this was discarded to use the mouse as consistent as possible to standarized the control input, so in later phases of the prototype it became their own view.
 <video autoplay loop muted playsinline style="width: 600px;">
   <source src="/assets/video/LuckyBingo/LuckyBingo_v0.2.mp4">
 </video>
