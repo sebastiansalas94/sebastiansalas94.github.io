@@ -43,5 +43,5 @@ The project is built in Unity with the XR Interaction Toolkit and OpenXR, target
 
 **My Responsibilities:**
 * Developed the gameplay tasks for the interacatable items.
-* SUpport research study and testing.
-* Integration with the VR Headset Meta Quest 3..
+* Support research study and testing.
+* Integration with the VR Headset Meta Quest 3.

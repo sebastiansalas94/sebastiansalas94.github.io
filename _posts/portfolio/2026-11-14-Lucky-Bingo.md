@@ -32,7 +32,7 @@ Guide Steve's decisions through this short and fun psychological-horror game and
 
 **Collaborative Team:**
 
-The music and ambience were made by [Jani Nendl](https://janinendlmusic.com/) using FMOD, and the art by [Elysia Li](https://elysiali-portfolio.framer.website/). In 7 days, we designed, developed, and finished the game we had in mind.
+The music and ambience were made by [Jani Nendl](https://janinendlmusic.com/) using FMOD, and the art by [Elysia Li](https://elysiali-portfolio.framer.website/p). In 7 days, we designed, developed, and finished the game we had in mind.
 
 <div class="paired-images">
   <div class="img-wrap"><img src="/assets/img/LuckyBingo/LuckyBingo_3.png" alt="Lucky Bingo screenshot" /></div>
@@ -59,14 +59,14 @@ The Game Jam was in seven days + a buffer of 2 days. We first started doing the 
 08/11/2026
 
 This is the prototype with the first sequence with the roll animation. 
-<video autoplay loop muted playsinline style="width: 800px;">
+<video autoplay loop muted playsinline style="width: 600px;">
   <source src="/assets/video/LuckyBingo/LuckyBingo_Sequence.mp4">
 </video>
 
 09/11/2026
 
 This is the prototype with the whole sequence. 
-<video autoplay loop muted playsinline style="width: 800px;">
+<video autoplay loop muted playsinline style="width: 600px;">
   <source src="/assets/video/LuckyBingo/LuckyBingo_v0.2.mp4">
 </video>
 
@@ -74,7 +74,7 @@ This is the prototype with the whole sequence.
 10/11/2026
 
 Initially we had this idea to mingle the results with a minigame but due to running out of time we decided to not use it. This is the prototype of the idea.
-<video autoplay loop muted playsinline style="width: 800px;">
+<video autoplay loop muted playsinline style="width: 600px;">
   <source src="/assets/video/LuckyBingo/LuckyBingo_Minigame.mp4">
 </video>
 
@@ -82,7 +82,7 @@ Initially we had this idea to mingle the results with a minigame but due to runn
 
 Initially we had this idea to mingle the results with a minigame but due to running out of time we decided to not use it. This is the prototype of the idea.
 
-<video autoplay loop muted playsinline style="width: 800px;">
+<video autoplay loop muted playsinline style="width: 600px;">
   <source src="/assets/video/LuckyBingo/LuckyBingo_WinBingoEnding.mp4">
 </video>
 
