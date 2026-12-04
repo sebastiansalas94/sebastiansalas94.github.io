@@ -4,8 +4,8 @@ title: "Counter Clockwise VR"
 subtitle: ""
 tech: Unity 3D, Virtual Reality (VR) 
 preview-video: /assets/video/CCVR/CCVR_MiniTrailer_720p.mp4
-cover-img: /assets/img/SupportalCombat/Witch_BT.png
-share-img: /assets/img/SupportalCombat/Witch_BT.png
+cover-img: /assets/img/CCVR/CCVR_TV.png
+share-img: /assets/img/CCVR/CCVR_TV.png
 gh-repo: daattali/beautiful-jekyll
 ---
 

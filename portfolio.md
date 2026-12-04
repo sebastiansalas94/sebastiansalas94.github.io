@@ -5,6 +5,14 @@ title: Portfolio
 This is a collection of my work to date, including personal projects, courses work, and game jam entries. For more, feel free to explore my [**Itch**](https://sebastiansalas94.itch.io/) page!
 
   <div class="row-portfolio">
+  <div class="col-4 col-6-medium col-12-small">
+      <article class="box style2">
+        <a class="card-overlay" href="https://sebastiansalas94.github.io/2026-11-14-LuckyBingo" aria-label="Open Lucky Bingo"></a>
+        <a href="https://sebastiansalas94.github.io/2026-11-14-LuckyBingo" class="image featured"><img src="/assets/img/LuckyBingo/LuckyBingo_2.png" alt=""></a>
+        <h3><a href="https://sebastiansalas94.github.io/2026-11-14-LuckyBingo">Lucky Bingo</a></h3>
+        <p>Unity 2026 Game Jam!</p>
+      </article>
+    </div>
     <div class="col-4 col-6-medium col-12-small">
       <article class="box style2">
         <a class="card-overlay" href="https://sebastiansalas94.github.io/2026-04-15-Supportal-Combat" aria-label="Open Supportal Combat"></a>
@@ -21,20 +29,19 @@ This is a collection of my work to date, including personal projects, courses wo
         <p>The chaotic 2 co-op action game with negotiations!</p>
       </article>
     </div>
-    <div class="col-4 col-6-medium col-12-small">
+  </div>
+
+  <br>
+
+  <div class="row-portfolio">
+      <div class="col-4 col-6-medium col-12-small">
       <article class="box style2">
         <a class="card-overlay" href="https://sebastiansalas94.github.io/2024-12-10-Smil-E-Mart" aria-label="Open Smil-E-Mart"></a>
         <a href="https://sebastiansalas94.github.io/2024-12-10-Smil-E-Mart" class="image featured"><img src="/assets/img/Smil-E-Mart/image1.png" alt=""></a>
         <h3><a href="https://sebastiansalas94.github.io/2024-12-10-Smil-E-Mart">Smil-E-Mart</a></h3>
         <p>A grocery store from the future!</p>
       </article>
-    </div>
-
-  </div>
-
-  <br>
-
-  <div class="row-portfolio">
+      </div>
       <div class="col-4 col-6-medium col-12-small">
       <article class="box style2">
         <a class="card-overlay" href="https://sebastiansalas94.github.io/2024-10-27-Company-Of-Heroes" aria-label="Open Company of Heroes"></a>
@@ -51,20 +58,19 @@ This is a collection of my work to date, including personal projects, courses wo
         <p>Applying MDA Framework</p>
       </article>
     </div>
-    <div class="col-4 col-6-medium col-12-small">
+  </div>
+
+  <br>
+
+  <div class="row-portfolio">
+      <div class="col-4 col-6-medium col-12-small">
       <article class="box style2">
         <a class="card-overlay" href="https://sebastiansalas94.github.io/2024-10-12-Kite-Game" aria-label="Open Kite Game"></a>
         <a href="https://sebastiansalas94.github.io/2024-10-12-Kite-Game" class="image featured"><img src="/assets/img/KiteGame/KiteGame_Start.png" alt=""></a>
         <h3><a href="https://sebastiansalas94.github.io/2024-10-12-Kite-Game">Kite Game</a></h3>
         <p>A game about a Kite.</p>
       </article>
-    </div>
-
-  </div>
-
-  <br>
-
-  <div class="row-portfolio">
+      </div>
       <div class="col-4 col-6-medium col-12-small">
       <article class="box style2">
         <a class="card-overlay" href="https://sebastiansalas94.github.io/2024-10-10-Portal-Echoes" aria-label="Open Portal Echoes"></a>
